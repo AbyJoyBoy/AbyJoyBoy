@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Abhishek Joy</h1>
 <h3 align="center">A passionate Embedded Software Engineer from India</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=abyjoyboy&label=Profile%20views&color=0e75b6&style=flat" alt="abyjoyboy" /> </p>
-
 - 💬 Ask me about **C, Microcontrollers, Data Structures**
 
 - ⚡ Fun fact **I am an Amateur cyclist**
