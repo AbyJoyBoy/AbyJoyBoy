@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=abyjoyboy&label=Profile%20views&color=0e75b6&style=flat" alt="abyjoyboy" /> </p>
 
-- 💬 Ask me about **C Microcontrollers Data Structures**
+- 💬 Ask me about **C, Microcontrollers, Data Structures**
 
 - ⚡ Fun fact **I am an Amateur cyclist**
 
